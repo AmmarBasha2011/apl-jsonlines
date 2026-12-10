@@ -3,7 +3,7 @@
  "package": "jsonlines",
  "version": "1.0.0",
  "title": "مكتبة jsonlines للغة APL",
- "description": "مكتبة jsonlines للغة APL. كلمات عربية للغة APL تلف حزمة jsonlines.",
+ "description": "قراءة ملفات JSON سطرًا بسطر وكتابتها بأسماء عربية: الفتح والتسلسل والأخطاء.",
  "entry": "jsonlines_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
